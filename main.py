@@ -1,18 +1,15 @@
-# inventory_manager_python/main.py
+
+import json  # Permite guardar y leer los datos en archivo JSON
+import os    # Permite verificar si existe el archivo
  
-import json  # Para guardar y leer los datos en archivo JSON
-import os    # Para verificar si existe el archivo
- 
-# Lista principal donde almacenamos los productos
+# Lista  donde almacenamos los productos
 inventario = []
  
-# Nombre del archivo donde guardaremos los datos
+# Archivo donde guardaremos los datos
 ARCHIVO = "inventory.json"
- 
-# =========================
+
 # Funciones de soporte
-# =========================
- 
+
 def cargar_inventario():
     """Carga los productos desde el archivo JSON si existe"""
     global inventario
@@ -119,9 +116,9 @@ def eliminar_producto():
     except ValueError:
         print("Entrada inválida.")
  
-# =========================
+
 # Función principal
-# =========================
+
  
 def main():
     cargar_inventario()  # Cargamos datos al iniciar
@@ -144,8 +141,8 @@ def main():
         else:
             print("Opción no válida. Intente de nuevo.")
  
-# =========================
+
 # Ejecutar el programa
-# =========================
+
 if __name__ == "__main__":
     main()
